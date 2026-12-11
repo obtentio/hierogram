@@ -1,0 +1,25 @@
+Third-Party Notices for Hierogram
+
+1. BiRefNet Lite 1024 for Core ML (bundled in release app builds)
+   License: MIT
+   Upstream model: ZhengPeng7/BiRefNet_lite by Peng Zheng et al. (MIT)
+     https://github.com/ZhengPeng7/BiRefNet
+     https://huggingface.co/ZhengPeng7/BiRefNet_lite (revision 7838f1c3472f827cd8ce13ab5ccc2ce48077360f)
+   Core ML conversion: miracle2k/birefnet-lite-coreml (Copyright 2026 miracle2k contributors, MIT)
+     https://github.com/miracle2k/birefnet-lite-coreml (commit 21bfc6879308f3b1efe5e356c4fa750a6ad1b7d)
+   Prior-art conversion adapted from: imperatormk/coreml-birefnet (MIT)
+     https://github.com/imperatormk/coreml-birefnet
+
+2. Depth Anything V2 Small for Core ML (optional download on first depth use)
+   License: Apache-2.0
+   Upstream model: Depth Anything V2 by Lihe Yang et al.
+   Core ML build: Apple (https://huggingface.co/apple/coreml-depth-anything-v2-small)
+
+3. RMBG-2.0 (not bundled, not downloaded)
+   License: CC BY-NC 4.0 (Bria AI)
+   Hierogram never bundles or downloads non-commercial weights. Users who accept
+   Bria's terms may convert their own local copy with tools/convert-birefnet-coreml.py
+   and load it via Load Model.
+
+4. Bundled sample images
+   Public domain or CC0. See app/Sources/Hierogram/Resources/CREDITS.json.

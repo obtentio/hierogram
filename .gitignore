@@ -1,0 +1,10 @@
+.DS_Store
+.build/
+.scratch/
+app/.build/
+app/Hierogram.app/
+app/Models/
+engine/.build/
+__pycache__/
+*.pyc
+*.zip
